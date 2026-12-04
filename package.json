@@ -1,0 +1,7 @@
+{
+  "name": "c390-portfolio-static",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build-static.js"
+  }
+}
