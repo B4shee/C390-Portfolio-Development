@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R Portfolio | UX Design, Web Application Development &amp; Mobile Application</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: #111827; overflow-x: hidden; }
+    .view-section { display: none; animation: fadeIn 0.28s ease-out forwards; }
+    .view-section.active { display: block; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    .wireframe-line { height: 1px; background-color: #9ca3af; width: 100%; margin-bottom: 1.65rem; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between bg-white text-gray-900 antialiased">
+
+  <!-- Shared Header Component -->
+  <div th:replace="~{fragments/header :: header}"></div>
+
+  <!-- Switchable View Components -->
+  <main class="flex-grow w-full">
+    <div th:replace="~{views/home :: homeView}"></div>
+    <div th:replace="~{views/ux-category :: uxCategoryView}"></div>
+    <div th:replace="~{views/web-dev-category :: webDevCategoryView}"></div>
+    <div th:replace="~{views/mobile-category :: mobileCategoryView}"></div>
+    <div th:replace="~{views/project-detail :: projectDetailView}"></div>
+    <div th:replace="~{views/certificate :: certificateView}"></div>
+    <div th:replace="~{views/contact :: contactView}"></div>
+  </main>
+
+  <!-- Shared Footer Component -->
+  <div th:replace="~{fragments/footer :: footer}"></div>
+
+  <!-- Source Code Modal Component -->
+  <div th:replace="~{fragments/source-modal :: sourceModal}"></div>
+
+  <!-- Inject Java Project Data & Load Client Logic -->
+  <script th:inline="javascript">
+    window.PORTFOLIO_PROJECTS = /*[[${projects}]]*/ {};
+  </script>
+  <script th:src="@{/js/portfolio.js}"></script>
+</body>
+</html>

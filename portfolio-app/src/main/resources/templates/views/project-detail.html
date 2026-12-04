@@ -1,0 +1,73 @@
+c<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<section th:fragment="projectDetailView" id="view-project-detail" class="view-section">
+  <div id="detail-hero-container" class="relative w-full h-[290px] sm:h-[360px] bg-stone-200 overflow-hidden flex items-center justify-center px-4">
+    <img id="detail-hero-img" src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1400&q=80" alt="Project Hero Banner" class="absolute inset-0 w-full h-full object-cover">
+    <div id="detail-ba-logo-hero" class="hidden absolute inset-0 w-full h-full bg-gradient-to-br from-sky-50 via-white to-blue-100 flex items-center justify-center p-8">
+      <div class="grid grid-cols-2 gap-4 w-full max-w-2xl h-full">
+        <img src="/assets/blue-archive-roster.png" alt="Blue Archive roster app screen" class="w-full h-full object-contain">
+        <img src="/assets/blue-archive-millennium.png" alt="Blue Archive Millennium roster app screen" class="w-full h-full object-contain">
+      </div>
+    </div>
+    <div id="detail-pokemon-hero" class="hidden absolute inset-0 w-full h-full bg-slate-900 flex items-center justify-center gap-3 px-4 pt-20 pb-3">
+      <img src="/assets/Screenshot_20261204_211522.png" alt="Pokemon card app showing Psychic-type cards" class="h-full w-auto max-w-[48%] object-contain">
+      <img src="/assets/Screenshot_20261204_211506.png" alt="Pokemon card app showing Dark-type cards" class="h-full w-auto max-w-[48%] object-contain">
+    </div>
+
+    <div id="detail-title-card" class="relative z-10 w-full max-w-xl bg-white/75 backdrop-blur-xs px-6 py-10 sm:px-12 sm:py-12 rounded-xs text-center shadow-xs border border-white/60">
+      <h1 id="detail-project-title" class="text-2xl sm:text-4xl font-semibold text-gray-900">Project Title</h1>
+      <p id="detail-project-tools" class="mt-4 text-sm sm:text-base font-medium text-gray-800">Tools: Adobe Illustrator</p>
+    </div>
+
+    <div id="detail-hero-badge" class="absolute bottom-3 left-3 sm:bottom-5 sm:left-6 z-10 bg-black text-white text-sm sm:text-xl font-bold tracking-wider px-4 py-1.5 uppercase">
+      PAPER PROTOTYPE
+    </div>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
+    <button type="button" onclick="navigateTo('home')" class="text-xs font-medium text-gray-500 hover:text-[#0066FF] transition-colors">
+      ← Back to Portfolio Categories
+    </button>
+    <span class="text-[11px] text-gray-400">Click lines below to edit notes</span>
+  </div>
+
+  <div class="w-full bg-[#00B4F0] py-3.5 px-4 text-center">
+    <h2 class="text-2xl sm:text-3xl font-normal text-white">Summary</h2>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-6 sm:px-10 pt-10 pb-8">
+    <div id="detail-summary-content" contenteditable="true" class="outline-none focus:bg-sky-50/40 rounded-sm p-1 transition-colors">
+      <div class="wireframe-line"></div>
+      <div class="wireframe-line"></div>
+    </div>
+  </div>
+
+  <div class="w-full bg-[#0066FF] py-3.5 px-4 text-center">
+    <h2 class="text-2xl sm:text-3xl font-normal text-white">Development Process</h2>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-6 sm:px-10 pt-10 pb-14">
+    <div id="detail-process-content" contenteditable="true" class="outline-none focus:bg-blue-50/40 rounded-sm p-1 transition-colors">
+      <div class="wireframe-line"></div>
+      <div class="wireframe-line"></div>
+    </div>
+
+    <div id="detail-github-link" class="hidden mt-8 text-center">
+      <a href="https://github.com/B4shee/L10_C346.git" target="_blank" rel="noopener noreferrer" class="text-sm sm:text-base font-medium text-[#0066FF] hover:text-blue-700 underline underline-offset-4 break-all">
+        https://github.com/B4shee/L10_C346.git
+      </a>
+    </div>
+
+    <div class="mt-8 text-center">
+      <h3 class="inline-block text-xl sm:text-2xl font-normal text-gray-900 border-b border-gray-300 pb-0.5 px-3">Reference</h3>
+    </div>
+
+    <div id="detail-reference-content" contenteditable="true" class="mt-6 outline-none focus:bg-gray-50 rounded-sm p-1 transition-colors">
+      <div class="wireframe-line"></div>
+      <div class="wireframe-line mb-0"></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

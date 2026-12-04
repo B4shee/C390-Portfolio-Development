@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<section th:fragment="homeView" id="view-home" class="view-section active">
+  <!-- Hero Banner -->
+  <div class="relative w-full h-[310px] sm:h-[380px] md:h-[420px] bg-[#06182c] overflow-hidden flex items-center justify-center px-4">
+    <svg class="absolute inset-0 w-full h-full object-cover opacity-90" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="techGlow" cx="45%" cy="45%" r="65%">
+          <stop offset="0%" stop-color="#194a7a"></stop>
+          <stop offset="55%" stop-color="#0b2442"></stop>
+          <stop offset="100%" stop-color="#040d1a"></stop>
+        </radialGradient>
+        <linearGradient id="traceBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"></stop>
+          <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.15"></stop>
+        </linearGradient>
+      </defs>
+      <rect width="1200" height="500" fill="url(#techGlow)"></rect>
+      <g stroke="url(#traceBlue)" stroke-width="2" fill="none">
+        <path d="M0 90 H240 L290 140 H520 L570 90 H880 L940 150 H1200"></path>
+        <path d="M0 160 H180 L230 210 H430 L490 270 H760 L820 210 H1200"></path>
+        <path d="M0 320 H290 L350 260 H620 L680 320 H960 L1020 260 H1200"></path>
+        <path d="M0 400 H210 L260 350 H540 L600 410 H890 L950 350 H1200"></path>
+      </g>
+    </svg>
+
+    <div class="relative z-10 w-full max-w-2xl bg-slate-500/55 backdrop-blur-[2px] px-6 py-8 sm:px-12 sm:py-11 rounded-sm shadow-lg text-left">
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+        Welcome To My<br>Portfolio
+      </h1>
+      <p class="mt-3 sm:mt-4 text-base sm:text-xl text-gray-100 font-normal">
+        Be curious to explore
+      </p>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO Banner -->
+  <div class="w-full bg-[#F2F2F2] py-10 sm:py-12 px-4 text-center mt-6">
+    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-wide text-[#00BFFF] uppercase">
+      PORTFOLIO
+    </h2>
+  </div>
+
+  <!-- 3-Column Portfolio Category Grid -->
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-14">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Card 1: UX Design Prototype -->
+      <div class="flex flex-col">
+        <div onclick="navigateTo('ux-category')" class="group cursor-pointer overflow-hidden rounded-lg shadow-sm bg-[#04237D] aspect-square flex items-center justify-center">
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UX vs. UI Design Illustration">
+            <rect width="400" height="400" fill="#04237D"></rect>
+            <rect x="120" y="134" width="76" height="86" rx="10" fill="#e14b9b"></rect>
+            <text x="158" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#ffffff">UX</text>
+            <text x="200" y="184" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#ffffff">vs.</text>
+            <rect x="216" y="134" width="76" height="86" rx="10" fill="#1884f7"></rect>
+            <text x="254" y="188" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#ffffff">UI</text>
+          </svg>
+        </div>
+        <h3 class="mt-3.5 text-sm font-bold text-gray-900">UX Design Prototype</h3>
+        <div class="mt-4 flex justify-center">
+          <button type="button" onclick="navigateTo('ux-category')" class="bg-black text-white text-xs font-medium px-6 py-2.5 rounded-md hover:bg-gray-800 active:scale-95 transition-all">
+            More &gt;
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 2: Web Application Development (Renamed from Cloud Application) -->
+      <div class="flex flex-col">
+        <div onclick="navigateToCategory('Web Application Development')" class="group cursor-pointer overflow-hidden rounded-lg shadow-sm bg-[#164b80] aspect-square flex items-center justify-center">
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Web Application Development Illustration">
+            <rect width="400" height="400" fill="#184e86"></rect>
+            <path d="M0 0 H185 C228 115 228 285 185 400 H0 Z" fill="#0f3d6e"></path>
+            <rect x="48" y="137" width="116" height="90" rx="6" fill="#1e1b4b"></rect>
+            <rect x="54" y="143" width="104" height="74" fill="#bfdbfe"></rect>
+            <text x="106" y="313" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Web Apps</text>
+            <polygon points="256,97 356,143 356,277 256,231" fill="#e0f2fe"></polygon>
+            <polygon points="261,111 351,152 351,267 261,226" fill="#172554"></polygon>
+            <text x="308" y="313" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#ffffff">Website</text>
+          </svg>
+        </div>
+        <h3 class="mt-3.5 text-sm font-bold text-gray-900">Web Application Development</h3>
+        <div class="mt-4 flex justify-center">
+          <button type="button" onclick="navigateToCategory('Web Application Development')" class="bg-black text-white text-xs font-medium px-6 py-2.5 rounded-md hover:bg-gray-800 active:scale-95 transition-all">
+            More &gt;
+          </button>
+        </div>
+      </div>
+
+      <!-- Card 3: Mobile Application -->
+      <div class="flex flex-col">
+        <div onclick="navigateToCategory('Mobile Application')" class="group cursor-pointer overflow-hidden rounded-lg shadow-sm bg-[#091536] aspect-square flex items-center justify-center">
+          <svg viewBox="0 0 400 400" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mobile Application Illustration">
+            <rect width="400" height="400" fill="#111d4a"></rect>
+            <path d="M192 78 C194 62, 214 56, 236 64 L252 72 C260 76, 262 96, 252 108 L234 118 C212 124, 192 114, 190 96 Z" fill="#090d1f" stroke="#67e8f9" stroke-width="2.5"></path>
+          </svg>
+        </div>
+        <h3 class="mt-3.5 text-sm font-bold text-gray-900">Mobile Application</h3>
+        <div class="mt-4 flex justify-center">
+          <button type="button" onclick="navigateToCategory('Mobile Application')" class="bg-black text-white text-xs font-medium px-6 py-2.5 rounded-md hover:bg-gray-800 active:scale-95 transition-all">
+            More &gt;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Story Section -->
+  <div id="about-section" class="max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-16">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-5">
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#00BFFF]">About Story</h2>
+        <h3 class="mt-4 text-sm sm:text-base font-semibold text-[#00D4FF]">Who Am I?</h3>
+        <p class="mt-2.5 text-sm leading-relaxed text-gray-500">
+          I am a Polytechnic student currently pursuing a Diploma in Information Technology. Throughout my studies, I have developed an interest in programming, software development and digital design. I consider myself a dependable and resilient individual who is willing to learn, adapt and overcome challenges.
+        </p>
+      </div>
+      <div class="md:col-span-7">
+        <div class="bg-[#0066FF] p-5 sm:p-7 rounded-xs shadow-sm">
+          <div class="overflow-hidden rounded-lg aspect-[4/3] sm:aspect-[16/11] bg-white flex items-center justify-center p-2 sm:p-3">
+            <img src="/assets/profile-pic.png" alt="Portrait of the portfolio creator" class="w-full h-full object-contain object-center">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

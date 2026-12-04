@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="sourceModal">
+  <button type="button" onclick="openSourceCodeModal()"
+          class="fixed bottom-4 right-4 z-40 bg-gray-900/90 hover:bg-black text-white text-xs font-medium px-3.5 py-2.5 rounded-full shadow-lg backdrop-blur-xs flex items-center gap-2 transition-all hover:scale-105 cursor-pointer">
+    <svg class="w-3.5 h-3.5 text-[#00FF00]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+    </svg>
+    <span>View Source Code</span>
+  </button>
+
+  <div id="source-code-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-slate-900 text-slate-100 w-full max-w-4xl max-h-[85vh] rounded-xl shadow-2xl border border-slate-700 flex flex-col overflow-hidden">
+      <div class="px-5 py-3.5 bg-slate-800 border-b border-slate-700 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="w-3 h-3 rounded-full bg-[#00FF00]"></span>
+          <h3 id="modal-title" class="text-sm font-semibold text-white">
+            index.html — Complete Rendered Source Code
+          </h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="copySourceCode()" class="bg-[#0066FF] hover:bg-blue-500 text-white text-xs font-medium px-3.5 py-1.5 rounded-md transition-colors cursor-pointer">
+            Copy Code
+          </button>
+          <button type="button" onclick="closeSourceCodeModal()" class="text-slate-400 hover:text-white text-lg font-bold px-2 py-0.5 rounded-md transition-colors cursor-pointer" aria-label="Close modal">
+            ×
+          </button>
+        </div>
+      </div>
+      <div class="p-4 overflow-auto flex-grow bg-slate-950">
+        <pre class="text-xs font-mono leading-relaxed text-emerald-300 whitespace-pre"><code id="source-code-display"></code></pre>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-notification" class="hidden fixed bottom-16 right-4 z-50 bg-gray-900 text-white text-xs font-medium px-4 py-2.5 rounded-lg shadow-lg transition-opacity"></div>
+</div>
+</body>
+</html>

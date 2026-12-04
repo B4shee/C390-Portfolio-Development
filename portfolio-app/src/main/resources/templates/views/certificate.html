@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<section th:fragment="certificateView" id="view-certificate" class="view-section">
+  <div class="relative w-full h-[270px] sm:h-[340px] bg-[#112a46] overflow-hidden flex items-center justify-center px-4">
+    <div class="absolute inset-0 bg-gradient-to-br from-[#10233d] via-[#1d4ed8] to-[#38bdf8]"></div>
+    <div class="relative z-10 w-full max-w-xl bg-white/50 backdrop-blur-xs px-6 py-7 sm:px-10 sm:py-9 rounded-xs shadow-sm">
+      <h1 class="text-2xl sm:text-4xl font-semibold text-white drop-shadow-xs">Certificates</h1>
+      <p class="mt-2.5 text-sm sm:text-lg text-white/95 leading-snug drop-shadow-xs">
+        HackerRank certifications demonstrating core programming and web development skills
+      </p>
+    </div>
+  </div>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+      <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-md">
+        <iframe src="/assets/certificates/css-basic.pdf#toolbar=0&navpanes=0" title="HackerRank CSS Basic Certificate" class="w-full aspect-[7/5] border-0 bg-gray-100"></iframe>
+        <div class="p-5">
+          <h2 class="text-lg font-bold text-gray-900">CSS (Basic)</h2>
+          <p class="mt-2 text-sm text-gray-600">HackerRank certificate earned 28 July 2026.</p>
+          <a href="/assets/certificates/css-basic.pdf" target="_blank" rel="noopener" class="mt-4 inline-block rounded-md bg-black px-5 py-2.5 text-xs font-medium text-white hover:bg-gray-800">Open Certificate</a>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-md">
+        <iframe src="/assets/certificates/javascript-basic.pdf#toolbar=0&navpanes=0" title="HackerRank JavaScript Basic Certificate" class="w-full aspect-[7/5] border-0 bg-gray-100"></iframe>
+        <div class="p-5">
+          <h2 class="text-lg font-bold text-gray-900">JavaScript (Basic)</h2>
+          <p class="mt-2 text-sm text-gray-600">HackerRank certificate earned 26 November 2026.</p>
+          <a href="/assets/certificates/javascript-basic.pdf" target="_blank" rel="noopener" class="mt-4 inline-block rounded-md bg-black px-5 py-2.5 text-xs font-medium text-white hover:bg-gray-800">Open Certificate</a>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-lg border border-gray-200 bg-white shadow-md">
+        <iframe src="/assets/certificates/java-basic.pdf#toolbar=0&navpanes=0" title="HackerRank Java Basic Certificate" class="w-full aspect-[7/5] border-0 bg-gray-100"></iframe>
+        <div class="p-5">
+          <h2 class="text-lg font-bold text-gray-900">Java (Basic)</h2>
+          <p class="mt-2 text-sm text-gray-600">HackerRank certificate earned 26 November 2026.</p>
+          <a href="/assets/certificates/java-basic.pdf" target="_blank" rel="noopener" class="mt-4 inline-block rounded-md bg-black px-5 py-2.5 text-xs font-medium text-white hover:bg-gray-800">Open Certificate</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<section th:fragment="uxCategoryView" id="view-ux-category" class="view-section">
+  <div class="relative w-full h-[270px] sm:h-[340px] bg-stone-800 overflow-hidden flex items-center justify-center px-4">
+    <img src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?auto=format&fit=crop&w=1400&q=80" alt="Category Hero Background" class="absolute inset-0 w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/20"></div>
+    <div class="relative z-10 w-full max-w-xl bg-white/45 backdrop-blur-xs px-6 py-7 sm:px-10 sm:py-9 rounded-xs shadow-sm">
+      <h1 class="text-2xl sm:text-4xl font-semibold text-white drop-shadow-xs">UX Design Prototype</h1>
+      <p class="mt-2.5 text-sm sm:text-lg text-white/95 leading-snug drop-shadow-xs">Here is where the projects related to UX are posted here</p>
+    </div>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 pt-6">
+    <button type="button" onclick="navigateTo('home')" class="inline-flex items-center text-xs font-medium text-gray-500 hover:text-[#0066FF] transition-colors">
+      ← Back to Portfolio Categories
+    </button>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-12">
+      <article onclick="openProjectDetail('Dark Mode UI Design System', 'Figma & Adobe XD', 'darkui')" class="group cursor-pointer bg-[#2400FF] p-5 sm:p-6 rounded-xs shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col">
+        <div class="w-full aspect-[16/10] bg-[#14151a] overflow-hidden rounded-xs p-2 flex items-center justify-center text-white text-xs">Dark Mode UI System</div>
+        <div class="mt-4 px-4 sm:px-6 pb-2 text-white">
+          <h2 class="text-base sm:text-lg font-medium">Dark Mode UI Design System</h2>
+          <p class="mt-2 text-sm text-white/90">Figma & Adobe XD Component Library</p>
+        </div>
+      </article>
+
+      <article onclick="openProjectDetail('The Role of Prototyping in UX Design', 'Adobe Illustrator & Miro', 'role')" class="group cursor-pointer bg-[#0066FF] p-5 sm:p-6 rounded-xs shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col">
+        <div class="w-full aspect-[16/10] bg-[#dcd6f7] overflow-hidden rounded-xs p-3 flex items-center justify-center text-indigo-950 text-xs font-bold">The Role of Prototyping in UX Design</div>
+        <div class="mt-4 px-4 sm:px-6 pb-2 text-white">
+          <h2 class="text-base sm:text-lg font-medium">The Role of Prototyping in UX Design</h2>
+          <p class="mt-2 text-sm text-white/90">Interactive Wireframe Architecture</p>
+        </div>
+      </article>
+
+      <article onclick="openProjectDetail('Mobile Wireframe User Journey Flow', 'Figma & Adobe Illustrator', 'userflow')" class="group cursor-pointer bg-[#00F5D4] p-5 sm:p-6 rounded-xs shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-200 flex flex-col">
+        <div class="w-full aspect-[16/10] bg-white overflow-hidden rounded-xs p-3 flex items-center justify-center text-slate-800 text-xs font-bold">Mobile Wireframe User Flow</div>
+        <div class="mt-4 px-4 sm:px-6 pb-2 text-white">
+          <h2 class="text-base sm:text-lg font-medium drop-shadow-xs">Mobile Wireframe User Journey Flow</h2>
+          <p class="mt-2 text-sm text-white/95 drop-shadow-xs">End-to-End Navigation Flowcharts</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</body>
+</html>
